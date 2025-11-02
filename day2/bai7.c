@@ -2,8 +2,8 @@
 int main()
 {
     int a, b;
-    printf(" Nhap thang/nam ");7
-    scanf("%d / %d", &a, &b);
+    printf(" Nhap thang/nam ");
+    scanf("%d  %d", &a, &b);
 
     if ((a == 1) || (a == 3) || (a == 5) || (a == 7) || (a == 8) | (a == 10) || (a == 12)) // nhập tháng có 31 ngày trước
     {
